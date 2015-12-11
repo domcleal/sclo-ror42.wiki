@@ -1,0 +1,14 @@
+<pre>
+sclo-ror42
+rubygem-builder
+rubygem-erubis
+rubygem-metaclass
+rubygem-mime-types
+rubygem-polyglot
+rubygem-ref
+rubygem-sdoc
+rubygem-sqlite3
+rubygem-test_declarative
+rubygem-introspection
+rubygem-mocha
+</pre>
