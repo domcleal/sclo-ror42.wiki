@@ -1,62 +1,66 @@
 # sclo-ror42 package list
 
-package | rh-ror41 | f23 | rawhide
---------|----------|-----|--------
-rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2
-rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2
-rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1
+Aiming for the latest version of Rails (4.2.5) from Rawhide.  Where a package is unchanged in version from ror41, import it straight from the older collection to reduce effort.
+
+Other packages can be taken from either Fedora 23 or Rawhide.
+
+package | rh-ror41 | f23 | rawhide | action
+--------|----------|-----|---------|-------
+rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
+rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
+rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide
 rubygem-atomic | 1.1.16 | 1.1.16-3 | 1.1.99-1
-rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2
-rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2
-rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2
-rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4
-rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4
-rubygem-coffee-rails | 4.0.1 | 4.1.0-2 | 4.1.0-2
+rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2 | rawhide
+rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2 | rawhide
+rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2 | ror41
+rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4 | ror41
+rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4 | ror41
+rubygem-coffee-rails | 4.0.1 | 4.1.0-2 | 4.1.0-2 | rawhide
 rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1
 rubygem-coffee-script-source | 1.6.3 | 1.6.3-2 | 1.10.0-1
-rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2
-rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4
-rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9
-rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2
+rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2 | rawhide
+rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41
+rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41
+rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2 | ror41
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1
-rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2
-rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4
-rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1
-rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1
-rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2
-rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2
-rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2
-rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2
-rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3
-rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2
-rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3
-rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1
-rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2
-rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2
-rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-railties | 4.1.5 | 4.2.3-1 | 4.2.5-1
-rubygem-ref | 1.0.5 | 1.0.5-2 | 1.0.5-2
-rubygem-rspec | 2.14.1 | 3.3.0-1 | 3.4.0-1
-rubygem-rspec-core | 2.14.5 | 3.3.2-3 | 3.4.1-2
-rubygem-rspec-expectations | 2.14.5 | 3.3.1-2 | 3.4.0-2
-rubygem-rspec-mocks | 2.14.5 | 3.3.2-3 | 3.4.0-2
-rubygem-sass | 3.3.8 | 3.4.4-2 | 3.4.19-1
-rubygem-sass-rails | 4.0.3 | 5.0.3-2 | 5.0.4-1
-rubygem-sdoc | 0.4.1 | 0.4.1-3 | 0.4.1-3
-rubygem-sinatra | 1.4.5 | 1.4.6-2 | 1.4.6-2
+rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide
+rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41
+rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
+rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
+rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | rawhide
+rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2 | ror41
+rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41
+rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2 | ror41
+rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41
+rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
+rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41
+rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide
+rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide
+rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide
+rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-railties | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-ref | 1.0.5 | 1.0.5-2 | 1.0.5-2 | ror41
+rubygem-rspec | 2.14.1 | 3.3.0-1 | 3.4.0-1 | f23
+rubygem-rspec-core | 2.14.5 | 3.3.2-3 | 3.4.1-2 | f23
+rubygem-rspec-expectations | 2.14.5 | 3.3.1-2 | 3.4.0-2 | f23
+rubygem-rspec-mocks | 2.14.5 | 3.3.2-3 | 3.4.0-2 | f23
+rubygem-sass | 3.3.8 | 3.4.4-2 | 3.4.19-1 | rawhide
+rubygem-sass-rails | 4.0.3 | 5.0.3-2 | 5.0.4-1 | rawhide
+rubygem-sdoc | 0.4.1 | 0.4.1-3 | 0.4.1-3 | ror41
+rubygem-sinatra | 1.4.5 | 1.4.6-2 | 1.4.6-2 | rawhide
 rubygem-spring | 1.1.3 | 1.3.6-2 | 1.4.0-1
-rubygem-sprockets | 2.12.3 | 3.2.0-2 | 3.2.0-2
-rubygem-sprockets-rails | 2.2.4 | 2.3.2-1 | 2.3.2-1
-rubygem-sqlite3 | 1.3.10 | 1.3.10-2 | 1.3.10-2
-rubygem-test_declarative | 0.0.5 | 0.0.5-9 | 0.0.5-9
-rubygem-therubyracer | 0.11.0 | 0.11.0-11 | 0.11.0-11
-rubygem-thread_safe | 0.3.4 | 0.3.5-2 | 0.3.5-2
+rubygem-sprockets | 2.12.3 | 3.2.0-2 | 3.2.0-2 | rawhide
+rubygem-sprockets-rails | 2.2.4 | 2.3.2-1 | 2.3.2-1 | rawhide
+rubygem-sqlite3 | 1.3.10 | 1.3.10-2 | 1.3.10-2 | ror41
+rubygem-test_declarative | 0.0.5 | 0.0.5-9 | 0.0.5-9 | ror41
+rubygem-therubyracer | 0.11.0 | 0.11.0-11 | 0.11.0-11 | ror41
+rubygem-thread_safe | 0.3.4 | 0.3.5-2 | 0.3.5-2 | rawhide
 rubygem-tilt | 1.4.1 | 1.4.1-3 | 2.0.1-1
-rubygem-treetop | 1.4.14 | 1.6.3-1 | 1.6.3-1
+rubygem-treetop | 1.4.14 | 1.6.3-1 | 1.6.3-1 | rawhide
 rubygem-turbolinks | 2.4.0 | 2.4.0-2 | 2.5.3-1
-rubygem-tzinfo | 1.2.2 | 1.2.2-2 | 1.2.2-2
-rubygem-uglifier | 2.4.0 | 2.4.0-3 | 2.4.0-3
+rubygem-tzinfo | 1.2.2 | 1.2.2-2 | 1.2.2-2 | ror41
+rubygem-uglifier | 2.4.0 | 2.4.0-3 | 2.4.0-3 | ror41
