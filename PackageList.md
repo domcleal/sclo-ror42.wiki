@@ -65,3 +65,10 @@ rubygem-treetop | 1.4.14 | 1.6.3-1 | 1.6.3-1 | rawhide
 rubygem-turbolinks | 2.4.0 | 2.4.0-2 | 2.5.3-1 | rawhide
 rubygem-tzinfo | 1.2.2 | 1.2.2-2 | 1.2.2-2 | ror41
 rubygem-uglifier | 2.4.0 | 2.4.0-3 | 2.4.0-3 | ror41
+
+### rspec
+
+F23 carries rspec2 and rspec (3.x), but many gems, particularly therubyracer, can't be tested under 3 alone.  The collection will probably stick to 2.x for now.  This affects some gems that do prefer 3.x:
+
+* bcrypt: spec file already ignores some failures from running 3.x tests under 2.x
+* mail: 2.6.3+ needs 3.x, but 2.6.1 and older use 2.x
