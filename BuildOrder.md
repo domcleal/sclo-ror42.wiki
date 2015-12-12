@@ -14,7 +14,6 @@ rubygem-rspec
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
-rubygem-rspec-support
 rubygem-sdoc
 rubygem-sqlite3
 rubygem-test_declarative
@@ -22,11 +21,11 @@ rubygem-test_declarative
 # round 2
 rubygem-introspection
 rubygem-mocha
+rubygem-therubyracer
 
 # disable bootstraps
 rubygem-diff-lcs
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
-rubygem-rspec-support
 </pre>
