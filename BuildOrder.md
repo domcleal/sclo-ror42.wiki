@@ -17,11 +17,13 @@ rubygem-rspec-mocks
 rubygem-sdoc
 rubygem-sqlite3
 rubygem-test_declarative
+rubygem-thread_safe
 
 # round 2
 rubygem-introspection
 rubygem-mocha
 rubygem-therubyracer
+rubygem-tzinfo
 
 # round 3
 rubygem-execjs
