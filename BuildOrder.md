@@ -23,6 +23,12 @@ rubygem-introspection
 rubygem-mocha
 rubygem-therubyracer
 
+# round 3
+rubygem-execjs
+
+# round 4
+rubygem-uglifier
+
 # disable bootstraps
 rubygem-diff-lcs
 rubygem-rspec-core
