@@ -58,11 +58,11 @@ rubygem-sprockets-rails | 2.2.4 | 2.3.2-1 | 2.3.2-1 | rawhide
 rubygem-sqlite3 | 1.3.10 | 1.3.10-2 | 1.3.10-2 | ror41 | copr
 rubygem-test_declarative | 0.0.5 | 0.0.5-9 | 0.0.5-9 | ror41 | copr
 rubygem-therubyracer | 0.11.0 | 0.11.0-11 | 0.11.0-11 | ror41 | copr
-rubygem-thread_safe | 0.3.4 | 0.3.5-2 | 0.3.5-2 | rawhide
+rubygem-thread_safe | 0.3.4 | 0.3.5-2 | 0.3.5-2 | rawhide | copr
 rubygem-tilt | 1.4.1 | 1.4.1-3 | 2.0.1-1 | rawhide
 rubygem-treetop | 1.4.14 | 1.6.3-1 | 1.6.3-1 | rawhide
 rubygem-turbolinks | 2.4.0 | 2.4.0-2 | 2.5.3-1 | rawhide
-rubygem-tzinfo | 1.2.2 | 1.2.2-2 | 1.2.2-2 | ror41
+rubygem-tzinfo | 1.2.2 | 1.2.2-2 | 1.2.2-2 | ror41 | copr
 rubygem-uglifier | 2.4.0 | 2.4.0-3 | 2.4.0-3 | ror41 | copr
 
 ### rspec
