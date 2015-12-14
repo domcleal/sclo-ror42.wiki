@@ -10,12 +10,14 @@ rubygem-erubis
 rubygem-metaclass
 rubygem-mime-types
 rubygem-polyglot
+rubygem-rack-protection
 rubygem-ref
 rubygem-rspec
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
 rubygem-sdoc
+rubygem-sinatra
 rubygem-sqlite3
 rubygem-test_declarative
 rubygem-thread_safe
@@ -30,13 +32,16 @@ rubygem-tzinfo
 
 # round 3
 rubygem-execjs
+rubygem-rack-test
 
 # round 4
 rubygem-uglifier
 
-# disable bootstraps
+# disable bootstrapsr
 rubygem-diff-lcs
+rubygem-rack-protection
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
+rubygem-sinatra
 </pre>
