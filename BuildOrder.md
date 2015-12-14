@@ -25,6 +25,7 @@ rubygem-introspection
 rubygem-mocha
 rubygem-rack
 rubygem-therubyracer
+rubygem-tilt
 rubygem-tzinfo
 
 # round 3
