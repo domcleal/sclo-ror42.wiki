@@ -3,6 +3,7 @@
 sclo-ror42
 
 # round 1
+rubygem-bacon
 rubygem-builder
 rubygem-diff-lcs
 rubygem-erubis
@@ -22,6 +23,7 @@ rubygem-thread_safe
 # round 2
 rubygem-introspection
 rubygem-mocha
+rubygem-rack
 rubygem-therubyracer
 rubygem-tzinfo
 
