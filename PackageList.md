@@ -24,6 +24,7 @@ rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1 | rawhide
 rubygem-coffee-script-source | 1.6.3 | 1.6.3-2 | 1.10.0-1 | rawhide
 rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2 | rawhide
 rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41 | copr
+rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide
 rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41 | copr
 rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2 | ror41 | copr
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
@@ -37,6 +38,7 @@ rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41 | copr
 rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2 | ror41 | copr
 rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41
 rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
+rubygem-nokogiri | | 1.6.7-0.1.rc3 | 1.6.7-0.1.rc3 | rawhide?
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
 rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
 rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide | copr
