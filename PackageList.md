@@ -39,8 +39,8 @@ rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41
 rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
 rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
-rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide
-rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide
+rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide | copr
+rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide | copr
 rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-railties | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-ref | 1.0.5 | 1.0.5-2 | 1.0.5-2 | ror41 | copr
@@ -51,7 +51,7 @@ rubygem-rspec-mocks | 2.14.5 | 3.3.2-3 | 3.4.0-2 | ror41 | copr
 rubygem-sass | 3.3.8 | 3.4.4-2 | 3.4.19-1 | rawhide
 rubygem-sass-rails | 4.0.3 | 5.0.3-2 | 5.0.4-1 | rawhide
 rubygem-sdoc | 0.4.1 | 0.4.1-3 | 0.4.1-3 | ror41 | copr
-rubygem-sinatra | 1.4.5 | 1.4.6-2 | 1.4.6-2 | rawhide
+rubygem-sinatra | 1.4.5 | 1.4.6-2 | 1.4.6-2 | rawhide | copr
 rubygem-spring | 1.1.3 | 1.3.6-2 | 1.4.0-1 | rawhide
 rubygem-sprockets | 2.12.3 | 3.2.0-2 | 3.2.0-2 | rawhide
 rubygem-sprockets-rails | 2.2.4 | 2.3.2-1 | 2.3.2-1 | rawhide
