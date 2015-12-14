@@ -37,7 +37,7 @@ rubygem-rack-test
 # round 4
 rubygem-uglifier
 
-# disable bootstrapsr
+# disable bootstraps
 rubygem-diff-lcs
 rubygem-rack-protection
 rubygem-rspec-core
