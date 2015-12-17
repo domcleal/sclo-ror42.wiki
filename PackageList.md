@@ -22,7 +22,7 @@ rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4 | ror41 | copr
 rubygem-coffee-rails | 4.0.1 | 4.1.0-2 | 4.1.0-2 | rawhide
 rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1 | rawhide | copr
 rubygem-coffee-script-source | 1.6.3 | 1.6.3-2 | 1.10.0-1 | rawhide | copr
-rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2 | rawhide
+rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2 | rawhide | copr
 rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41 | copr
 rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide | copr
 rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41 | copr
