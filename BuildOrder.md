@@ -10,6 +10,7 @@ rubygem-diff-lcs
 rubygem-erubis
 rubygem-metaclass
 rubygem-mime-types
+rubygem-nokogiri
 rubygem-polyglot
 rubygem-rack-protection
 rubygem-ref
@@ -38,6 +39,7 @@ rubygem-rack-test
 
 # round 4
 rubygem-coffee-script
+rubygem-ejs
 rubygem-uglifier
 
 # disable bootstraps
