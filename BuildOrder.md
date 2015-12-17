@@ -26,6 +26,7 @@ rubygem-test_declarative
 rubygem-thread_safe
 
 # round 2
+rubygem-bcrypt
 rubygem-introspection
 rubygem-mocha
 rubygem-rack
