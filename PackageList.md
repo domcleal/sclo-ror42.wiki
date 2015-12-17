@@ -20,8 +20,8 @@ rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2 | ror41
 rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4 | ror41
 rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4 | ror41 | copr
 rubygem-coffee-rails | 4.0.1 | 4.1.0-2 | 4.1.0-2 | rawhide
-rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1 | rawhide
-rubygem-coffee-script-source | 1.6.3 | 1.6.3-2 | 1.10.0-1 | rawhide
+rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1 | rawhide | copr
+rubygem-coffee-script-source | 1.6.3 | 1.6.3-2 | 1.10.0-1 | rawhide | copr
 rubygem-dalli | 2.7.2 | 2.7.4-2 | 2.7.4-2 | rawhide
 rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41 | copr
 rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide
@@ -50,7 +50,7 @@ rubygem-rspec | 2.14.1 | 3.3.0-1 | 3.4.0-1 | ror41 | copr
 rubygem-rspec-core | 2.14.5 | 3.3.2-3 | 3.4.1-2 | ror41 | copr
 rubygem-rspec-expectations | 2.14.5 | 3.3.1-2 | 3.4.0-2 | ror41 | copr
 rubygem-rspec-mocks | 2.14.5 | 3.3.2-3 | 3.4.0-2 | ror41 | copr
-rubygem-sass | 3.3.8 | 3.4.4-2 | 3.4.19-1 | rawhide
+rubygem-sass | 3.3.8 | 3.4.4-2 | 3.4.19-1 | rawhide | copr
 rubygem-sass-rails | 4.0.3 | 5.0.3-2 | 5.0.4-1 | rawhide
 rubygem-sdoc | 0.4.1 | 0.4.1-3 | 0.4.1-3 | ror41 | copr
 rubygem-sinatra | 1.4.5 | 1.4.6-2 | 1.4.6-2 | rawhide | copr
