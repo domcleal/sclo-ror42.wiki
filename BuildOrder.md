@@ -3,6 +3,7 @@
 sclo-ror42
 
 # round 1
+rubygem-arel
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
@@ -47,7 +48,11 @@ rubygem-ejs
 rubygem-uglifier
 
 # round 5
+rubygem-activemodel
 rubygem-sprockets
+
+# round 6
+rubygem-activerecord
 
 # disable bootstraps
 rubygem-dalli
