@@ -42,6 +42,9 @@ rubygem-coffee-script
 rubygem-ejs
 rubygem-uglifier
 
+# round 5
+rubygem-sprockets
+
 # disable bootstraps
 rubygem-diff-lcs
 rubygem-rack-protection
