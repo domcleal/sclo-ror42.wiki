@@ -5,6 +5,7 @@ sclo-ror42
 # round 1
 rubygem-bacon
 rubygem-builder
+rubygem-coffee-script-source
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-metaclass
@@ -35,6 +36,7 @@ rubygem-execjs
 rubygem-rack-test
 
 # round 4
+rubygem-coffee-script
 rubygem-uglifier
 
 # disable bootstraps
