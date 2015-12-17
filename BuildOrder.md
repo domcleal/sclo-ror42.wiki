@@ -7,6 +7,7 @@ rubygem-arel
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
+rubygem-rails-deprecated_sanitizer
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-metaclass
@@ -49,6 +50,7 @@ rubygem-uglifier
 
 # round 5
 rubygem-activemodel
+rubygem-rails-dom-testing
 rubygem-sprockets
 
 # round 6
@@ -58,6 +60,7 @@ rubygem-activerecord
 rubygem-dalli
 rubygem-diff-lcs
 rubygem-rack-protection
+rubygem-rails-deprecated_sanitizer
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
