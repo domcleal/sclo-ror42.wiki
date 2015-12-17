@@ -11,7 +11,7 @@ rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
 rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
 rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
-rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide
 rubygem-atomic | 1.1.16 | 1.1.16-3 | 1.1.99-1 | ror41 | copr
 rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2 | rawhide | copr
@@ -28,7 +28,7 @@ rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide | copr
 rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41 | copr
 rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2 | ror41 | copr
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
-rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide
+rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
 rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
 rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
