@@ -6,7 +6,6 @@ sclo-ror42
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
-rubygem-dalli
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-metaclass
@@ -37,9 +36,12 @@ rubygem-tzinfo
 
 # round 3
 rubygem-execjs
+rubygem-dalli
+rubygem-i18n
 rubygem-rack-test
 
 # round 4
+rubygem-activesupport
 rubygem-coffee-script
 rubygem-ejs
 rubygem-uglifier
