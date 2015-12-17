@@ -31,6 +31,7 @@ rubygem-thread_safe
 # round 2
 rubygem-bcrypt
 rubygem-introspection
+rubygem-loofah
 rubygem-mocha
 rubygem-rack
 rubygem-therubyracer
@@ -56,6 +57,7 @@ rubygem-sprockets
 
 # round 6
 rubygem-activerecord
+rubygem-rails-html-sanitizer
 
 # disable bootstraps
 rubygem-dalli
