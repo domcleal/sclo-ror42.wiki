@@ -9,10 +9,10 @@ package | rh-ror41 | f23 | rawhide | source | status
 rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
 rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide
-rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | git
-rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | git
-rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | git
-rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide | git
+rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
+rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
+rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
+rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide | copr
 rubygem-atomic | 1.1.16 | 1.1.16-3 | 1.1.99-1 | ror41 | copr
 rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2 | rawhide | copr
 rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2 | rawhide | copr
@@ -32,7 +32,7 @@ rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
 rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
 rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
-rubygem-loofah | | 2.0.2-2 | 2.0.2-2 | rawhide
+rubygem-loofah | | 2.0.2-2 | 2.0.2-2 | rawhide | copr
 rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | rawhide
 rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2 | ror41 | copr
 rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41 | copr
@@ -42,12 +42,13 @@ rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
 rubygem-nokogiri | | 1.6.7-0.1.rc3 | 1.6.7-0.1.rc3 | rawhide | copr
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
 rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
+rubygem-rack-cache | | 1.2-7 | 1.2-7 | rawhide
 rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide | copr
 rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide | copr
 rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
-rubygem-rails-dom-testing | | 1.0.5-2 | 1.0.5-2 | rawhide
-rubygem-rails-deprecated_sanitizer | | 1.0.3-3 | 1.0.3-3 | rawhide
-rubygem-rails-html-sanitizer | | 1.0.2-1 | 1.0.2-1 | rawhide
+rubygem-rails-dom-testing | | 1.0.5-2 | 1.0.5-2 | rawhide | copr
+rubygem-rails-deprecated_sanitizer | | 1.0.3-3 | 1.0.3-3 | rawhide | copr
+rubygem-rails-html-sanitizer | | 1.0.2-1 | 1.0.2-1 | rawhide | copr
 rubygem-railties | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-ref | 1.0.5 | 1.0.5-2 | 1.0.5-2 | ror41 | copr
 rubygem-rr | | 1.1.2-4 | 1.1.2-4 | rawhide | copr
