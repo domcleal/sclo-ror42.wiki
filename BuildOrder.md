@@ -16,6 +16,7 @@ rubygem-nokogiri
 rubygem-polyglot
 rubygem-rack-protection
 rubygem-ref
+rubygem-rr
 rubygem-rspec
 rubygem-rspec-core
 rubygem-rspec-expectations
