@@ -15,7 +15,7 @@ rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide
 rubygem-atomic | 1.1.16 | 1.1.16-3 | 1.1.99-1 | ror41 | copr
 rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2 | rawhide | copr
-rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2 | rawhide
+rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2 | rawhide | copr
 rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2 | ror41
 rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4 | ror41
 rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4 | ror41 | copr
