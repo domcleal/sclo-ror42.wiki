@@ -6,6 +6,7 @@ sclo-ror42
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
+rubygem-dalli
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-metaclass
@@ -47,6 +48,7 @@ rubygem-uglifier
 rubygem-sprockets
 
 # disable bootstraps
+rubygem-dalli
 rubygem-diff-lcs
 rubygem-rack-protection
 rubygem-rspec-core
