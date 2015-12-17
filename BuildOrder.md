@@ -17,6 +17,7 @@ rubygem-rspec
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
+rubygem-sass
 rubygem-sdoc
 rubygem-sinatra
 rubygem-sqlite3
