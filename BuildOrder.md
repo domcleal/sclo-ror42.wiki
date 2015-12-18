@@ -3,6 +3,8 @@
 sclo-ror42
 
 # round 1
+rubygem-actionpack
+rubygem-actionview
 rubygem-arel
 rubygem-bacon
 rubygem-builder
@@ -62,6 +64,8 @@ rubygem-activerecord
 rubygem-rails-html-sanitizer
 
 # disable bootstraps
+rubygem-actionpack
+rubygem-actionview
 rubygem-dalli
 rubygem-diff-lcs
 rubygem-rack-protection
