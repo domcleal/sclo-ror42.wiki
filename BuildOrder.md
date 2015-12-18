@@ -10,6 +10,7 @@ rubygem-coffee-script-source
 rubygem-rails-deprecated_sanitizer
 rubygem-diff-lcs
 rubygem-erubis
+rubygem-journey
 rubygem-metaclass
 rubygem-mime-types
 rubygem-nokogiri
@@ -42,6 +43,7 @@ rubygem-tzinfo
 rubygem-execjs
 rubygem-dalli
 rubygem-i18n
+rubygem-rack-cache
 rubygem-rack-test
 
 # round 4
