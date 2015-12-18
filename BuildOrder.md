@@ -76,6 +76,10 @@ rubygem-sprockets-rails
 
 # round 8
 rubygem-actionmailer
+rubygem-coffee-rails
+
+# round 9
+rubygem-sass-rails
 
 # disable bootstraps
 rubygem-actionpack
