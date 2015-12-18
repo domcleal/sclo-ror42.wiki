@@ -17,8 +17,8 @@ rubygem-arel | 5.0.0 | 6.0.0-2 | 6.0.3-1 | rawhide | copr
 rubygem-atomic | 1.1.16 | 1.1.16-3 | 1.1.99-1 | ror41 | copr
 rubygem-bacon | 1.1.0 | 1.2.0-2 | 1.2.0-2 | rawhide | copr
 rubygem-bcrypt | 3.1.9 | 3.1.10-2 | 3.1.10-2 | rawhide | copr
-rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2 | ror41
-rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4 | ror41
+rubygem-bson | 1.10.2 | 1.10.2-2 | 1.10.2-2 | ror41 | copr
+rubygem-bson_ext | 1.10.2 | 1.10.2-4 | 1.10.2-4 | ror41 | copr
 rubygem-builder | 3.2.2 | 3.2.2-4 | 3.2.2-4 | ror41 | copr
 rubygem-coffee-rails | 4.0.1 | 4.1.0-2 | 4.1.0-2 | rawhide
 rubygem-coffee-script | 2.2.0 | 2.3.0-2 | 2.4.1-1 | rawhide | copr
@@ -40,7 +40,7 @@ rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | 2.6.1 | copr
 rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2 | ror41 | copr
 rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41 | copr
 rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2 | ror41 | copr
-rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41
+rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41 | copr
 rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
 rubygem-nokogiri | | 1.6.7-0.1.rc3 | 1.6.7-0.1.rc3 | rawhide | copr
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
@@ -48,7 +48,7 @@ rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
 rubygem-rack-cache | | 1.2-7 | 1.2-7 | rawhide | copr
 rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide | copr
 rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide | copr
-rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-rails-dom-testing | | 1.0.5-2 | 1.0.5-2 | rawhide | copr
 rubygem-rails-deprecated_sanitizer | | 1.0.3-3 | 1.0.3-3 | rawhide | copr
 rubygem-rails-html-sanitizer | | 1.0.2-1 | 1.0.2-1 | rawhide | copr
