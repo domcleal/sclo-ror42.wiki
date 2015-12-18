@@ -18,6 +18,7 @@ rubygem-mime-types
 rubygem-nokogiri
 rubygem-polyglot
 rubygem-rack-protection
+rubygem-railties
 rubygem-ref
 rubygem-rr
 rubygem-rspec
@@ -62,6 +63,7 @@ rubygem-sprockets
 
 # round 6
 rubygem-activerecord
+rubygem-globalid
 rubygem-rails-html-sanitizer
 
 # disable bootstraps
@@ -71,6 +73,7 @@ rubygem-dalli
 rubygem-diff-lcs
 rubygem-rack-protection
 rubygem-rails-deprecated_sanitizer
+rubygem-railties
 rubygem-rspec-core
 rubygem-rspec-expectations
 rubygem-rspec-mocks
