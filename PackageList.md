@@ -6,10 +6,10 @@ Other packages can be taken from either Fedora 23 or Rawhide.
 
 package | rh-ror41 | f23 | rawhide | source | status
 --------|----------|-----|---------|--------|-------
-rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide | copr
 rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide | copr
-rubygem-activejob | | 4.2.3-1 | 4.2.5-1 | rawhide
+rubygem-activejob | | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
