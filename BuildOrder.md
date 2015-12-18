@@ -72,6 +72,7 @@ rubygem-rails-html-sanitizer
 
 # round 7
 rubygem-activejob
+rubygem-sprockets-rails
 
 # round 8
 rubygem-actionmailer
