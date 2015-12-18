@@ -35,6 +35,7 @@ rubygem-thread_safe
 rubygem-bcrypt
 rubygem-introspection
 rubygem-loofah
+rubygem-mail
 rubygem-mocha
 rubygem-rack
 rubygem-therubyracer
