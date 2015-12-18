@@ -32,7 +32,7 @@ rubygem-globalid | | 0.3.3-2 | 0.3.3-2 | rawhide | copr
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
 rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
-rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
+rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide | copr
 rubygem-journey | | 1.0.4-8 | 1.0.4-8 | rawhide | copr
 rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
 rubygem-loofah | | 2.0.2-2 | 2.0.2-2 | rawhide | copr
@@ -41,7 +41,7 @@ rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2 | ror41 | copr
 rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41 | copr
 rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2 | ror41 | copr
 rubygem-mongo | 1.10.2 | 1.10.2-1 | 1.10.2-3 | ror41 | copr
-rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
+rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide | copr
 rubygem-nokogiri | | 1.6.7-0.1.rc3 | 1.6.7-0.1.rc3 | rawhide | copr
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
 rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
