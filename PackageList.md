@@ -28,7 +28,7 @@ rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41 | copr
 rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide | copr
 rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41 | copr
 rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2 | ror41 | copr
-rubygem-globalid | | 0.3.3-2 | 0.3.3-2 | rawhide
+rubygem-globalid | | 0.3.3-2 | 0.3.3-2 | rawhide | copr
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
 rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
