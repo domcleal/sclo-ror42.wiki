@@ -14,6 +14,7 @@ rubygem-erubis
 rubygem-journey
 rubygem-metaclass
 rubygem-mime-types
+rubygem-mongo
 rubygem-nokogiri
 rubygem-polyglot
 rubygem-rack-protection
