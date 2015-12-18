@@ -9,6 +9,7 @@ package | rh-ror41 | f23 | rawhide | source | status
 rubygem-actionmailer | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-actionpack | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide | copr
 rubygem-actionview | 4.1.5 | 4.2.3-2 | 4.2.5-2 | rawhide | copr
+rubygem-activejob | | 4.2.3-1 | 4.2.5-1 | rawhide
 rubygem-activemodel | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-activerecord | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
 rubygem-activesupport | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide | copr
@@ -27,6 +28,7 @@ rubygem-diff-lcs | 1.2.5 | 1.2.5-3 | 1.2.5-4 | ror41 | copr
 rubygem-ejs | | 1.1.1-2 | 1.1.1-2 | rawhide | copr
 rubygem-erubis | 2.7.0 | 2.7.0-9 | 2.7.0-9 | ror41 | copr
 rubygem-execjs | 2.2.0 | 2.2.0-2 | 2.2.0-2 | ror41 | copr
+rubygem-globalid | | 0.3.3-2 | 0.3.3-2 | rawhide
 rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
 rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
@@ -34,7 +36,7 @@ rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
 rubygem-journey | | 1.0.4-8 | 1.0.4-8 | rawhide | copr
 rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
 rubygem-loofah | | 2.0.2-2 | 2.0.2-2 | rawhide | copr
-rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | rawhide
+rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | 2.6.1 | copr
 rubygem-metaclass | 0.0.4 | 0.0.4-2 | 0.0.4-2 | ror41 | copr
 rubygem-mime-types | 1.25.1 | 1.25.1-2 | 1.25.1-2 | ror41 | copr
 rubygem-mocha | 1.1.0 | 1.1.0-2 | 1.1.0-2 | ror41 | copr
