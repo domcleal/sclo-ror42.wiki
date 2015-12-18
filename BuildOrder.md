@@ -9,7 +9,6 @@ rubygem-arel
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
-rubygem-rails-deprecated_sanitizer
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-journey
@@ -18,6 +17,8 @@ rubygem-mime-types
 rubygem-nokogiri
 rubygem-polyglot
 rubygem-rack-protection
+rubygem-rails
+rubygem-rails-deprecated_sanitizer
 rubygem-railties
 rubygem-ref
 rubygem-rr
