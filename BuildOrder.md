@@ -66,6 +66,12 @@ rubygem-activerecord
 rubygem-globalid
 rubygem-rails-html-sanitizer
 
+# round 7
+rubygem-activejob
+
+# round 8
+rubygem-actionmailer
+
 # disable bootstraps
 rubygem-actionpack
 rubygem-actionview
