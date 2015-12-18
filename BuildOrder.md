@@ -59,11 +59,13 @@ rubygem-uglifier
 
 # round 5
 rubygem-activemodel
+rubygem-bson
 rubygem-rails-dom-testing
 rubygem-sprockets
 
 # round 6
 rubygem-activerecord
+rubygem-bson_ext
 rubygem-globalid
 rubygem-rails-html-sanitizer
 
