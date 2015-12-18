@@ -31,7 +31,7 @@ rubygem-hike | 1.2.3 | 1.2.3-2 | 2.1.3-1 | unused?
 rubygem-i18n | 0.6.11 | 0.7.0-2 | 0.7.0-2 | rawhide | copr
 rubygem-introspection | 0.0.3 | 0.0.3-4 | 0.0.3-4 | ror41 | copr
 rubygem-jbuilder | 2.2.2 | 2.3.0-1 | 2.3.2-1 | rawhide
-rubygem-journey | | 1.0.4-8 | 1.0.4-8 | rawhide |
+rubygem-journey | | 1.0.4-8 | 1.0.4-8 | rawhide | copr
 rubygem-jquery-rails | 3.1.0 | 4.0.4-1 | 4.0.4-1 | rawhide
 rubygem-loofah | | 2.0.2-2 | 2.0.2-2 | rawhide | copr
 rubygem-mail | 2.5.4 | 2.6.3-2 | 2.6.3-2 | rawhide
@@ -43,7 +43,7 @@ rubygem-multi_json | 1.8.4 | 1.10.1-2 | 1.10.1-2 | rawhide
 rubygem-nokogiri | | 1.6.7-0.1.rc3 | 1.6.7-0.1.rc3 | rawhide | copr
 rubygem-polyglot | 0.3.4 | 0.3.4-3 | 0.3.4-3 | ror41 | copr
 rubygem-rack | 1.5.2 | 1.6.2-1 | 1.6.2-1 | rawhide | copr
-rubygem-rack-cache | | 1.2-7 | 1.2-7 | rawhide
+rubygem-rack-cache | | 1.2-7 | 1.2-7 | rawhide | copr
 rubygem-rack-protection | 1.5.0 | 1.5.3-2 | 1.5.3-2 | rawhide | copr
 rubygem-rack-test | 0.6.2 | 0.6.3-2 | 0.6.3-2 | rawhide | copr
 rubygem-rails | 4.1.5 | 4.2.3-1 | 4.2.5-1 | rawhide
