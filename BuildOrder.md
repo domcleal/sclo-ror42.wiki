@@ -40,6 +40,7 @@ rubygem-introspection
 rubygem-loofah
 rubygem-mail
 rubygem-mocha
+rubygem-multi_json
 rubygem-rack
 rubygem-therubyracer
 rubygem-tilt
@@ -79,6 +80,7 @@ rubygem-actionmailer
 rubygem-coffee-rails
 
 # round 9
+rubygem-jbuilder
 rubygem-sass-rails
 
 # disable bootstraps
