@@ -9,6 +9,7 @@ rubygem-arel
 rubygem-bacon
 rubygem-builder
 rubygem-coffee-script-source
+rubygem-concurrent-ruby
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-journey
