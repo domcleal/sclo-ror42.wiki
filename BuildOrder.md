@@ -71,18 +71,18 @@ rubygem-sprockets
 # round 6
 rubygem-activerecord
 rubygem-bson_ext
-rubygem-globalid
 rubygem-rails-html-sanitizer
 
 # round 7
-rubygem-activejob
+rubygem-globalid
 rubygem-sprockets-rails
 
 # round 8
-rubygem-actionmailer
+rubygem-activejob
 rubygem-coffee-rails
 
 # round 9
+rubygem-actionmailer
 rubygem-jbuilder
 rubygem-sass-rails
 </pre>
