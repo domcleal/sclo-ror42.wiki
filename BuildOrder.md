@@ -84,17 +84,17 @@ rubygem-coffee-rails
 # round 9
 rubygem-jbuilder
 rubygem-sass-rails
-
-# disable bootstraps
-rubygem-actionpack
-rubygem-actionview
-rubygem-dalli
-rubygem-diff-lcs
-rubygem-rack-protection
-rubygem-rails-deprecated_sanitizer
-rubygem-railties
-rubygem-rspec-core
-rubygem-rspec-expectations
-rubygem-rspec-mocks
-rubygem-sinatra
 </pre>
+
+After the main builds, disable bootstraps:
+
+* rubygem-actionpack (#7)
+* rubygem-actionview (#3)
+* rubygem-dalli (#5)
+* rubygem-diff-lcs
+* rubygem-rack-protection
+* rubygem-rails-deprecated_sanitizer
+* rubygem-railties (#6)
+* rubygem-rspec-expectations
+* rubygem-rspec-mocks
+* rubygem-sinatra
