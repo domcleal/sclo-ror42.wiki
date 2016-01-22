@@ -5,6 +5,7 @@ sclo-ror42
 # round 1
 rubygem-actionpack
 rubygem-actionview
+rubygem-atomic
 rubygem-arel
 rubygem-bacon
 rubygem-builder
@@ -36,6 +37,7 @@ rubygem-sqlite3
 rubygem-spring
 rubygem-test_declarative
 rubygem-thread_safe
+rubygem-turbolinks
 
 # round 2
 rubygem-bcrypt
