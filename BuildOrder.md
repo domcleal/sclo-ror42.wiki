@@ -12,6 +12,7 @@ rubygem-coffee-script-source
 rubygem-diff-lcs
 rubygem-erubis
 rubygem-journey
+rubygem-jquery-rails
 rubygem-metaclass
 rubygem-mime-types
 rubygem-mongo
@@ -31,6 +32,7 @@ rubygem-sass
 rubygem-sdoc
 rubygem-sinatra
 rubygem-sqlite3
+rubygem-spring
 rubygem-test_declarative
 rubygem-thread_safe
 
