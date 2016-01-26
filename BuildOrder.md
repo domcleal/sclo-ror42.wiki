@@ -40,6 +40,7 @@ rubygem-thread_safe
 rubygem-turbolinks
 
 # round 2
+# bug here, as mocha needs introspection
 rubygem-bcrypt
 rubygem-introspection
 rubygem-loofah
@@ -85,6 +86,8 @@ rubygem-coffee-rails
 
 # round 9
 rubygem-actionmailer
+
+# round 10
 rubygem-jbuilder
 rubygem-sass-rails
 </pre>
